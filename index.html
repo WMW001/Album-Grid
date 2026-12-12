@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zn-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Album Grid - 创建自己的专辑九宫格</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    
+    <!--标题-->
+    <header>
+        <h1>Album Grid</h1>
+        <p>创建自己的专辑九宫格</p>
+    </header>
+
+    <main>
+        
+        
+        <!--专辑搜索--> 
+        <section id="search-section">
+
+            <h2>搜索专辑</h2>
+        
+
+            <form id="search-form">
+                <input type="text"
+                       id="search-input"
+                       placeholder="请输入想要搜索的专辑名或者作者">
+                <input type="submit" value="搜索">
+            </form>
+
+
+            <!--搜索结果-->
+            <div id="search-result">
+            </div>
+
+            <p id="select-tip">请先搜索并选择一张专辑</p>
+
+        </section>
+
+
+        <!--选择九宫格模板-->
+        <section id="template-section">
+
+            <h2>选择九宫格的主题</h2>
+
+            <select id="template-select">
+                <option value="color">不同色彩</option>
+                <option value="music">音乐风格</option>
+                <option value="meaning">人生路标</option>
+                <option value="mine">个人风格</option>
+            </select>
+
+        </section>
+
+
+        <!--九宫格本体-->
+        <section id="grid-section">
+            <h2>我的专辑九宫格</h2>
+
+            <div id="album-grid">
+
+                    <div class="grid-item" data-slot="0">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-slot="1">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+                   <div class="grid-item" data-slot="2">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+                   <div class="grid-item" data-slot="3">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+                   <div class="grid-item" data-slot="4">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+                   <div class="grid-item" data-slot="5">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+                   <div class="grid-item" data-slot="6">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+                   <div class="grid-item" data-slot="7">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+                    <div class="grid-item" data-slot="8">
+                        <h3 class="theme-name">主题名称</h3>
+
+                        <div class="album-info">
+                        <p>等待添加专辑</p>
+                        </div>
+                    </div>
+
+            </div>
+            
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
