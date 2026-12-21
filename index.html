@@ -13,7 +13,7 @@
     <!--标题-->
     <header>
         <h1>Album Grid</h1>
-        <p>创建自己的专辑九宫格</p>
+        <p>创建自己的专辑九宫格 by WMW001</p>
     </header>
 
     <main>
@@ -134,14 +134,161 @@
                         <p>等待添加专辑</p>
                         </div>
                     </div>
+                
+            </div>
+
+<!-- 自定义九宫格元素 -->
+<div id="custom-editor">
+
+    <h3>自定义格子----自由编辑九宫格元素</h3>
+
+    <!-- 选择要编辑的格子 -->
+    <label for="edit-slot">选择格子：</label>
+    <select id="edit-slot">
+        <option value="0">第 1 格</option>
+        <option value="1">第 2 格</option>
+        <option value="2">第 3 格</option>
+        <option value="3">第 4 格</option>
+        <option value="4">第 5 格</option>
+        <option value="5">第 6 格</option>
+        <option value="6">第 7 格</option>
+        <option value="7">第 8 格</option>
+        <option value="8">第 9 格</option>
+    </select>
+
+    <br><br>
+
+    <!-- 修改标题 -->
+    <label for="edit-title">格子标题：</label>
+    <input type="text" id="edit-title" placeholder="输入自定义标题">
+
+    <br><br>
+
+    <!-- 修改背景颜色 -->
+    <label for="edit-background">背景颜色：</label>
+    <input type="color" id="edit-background" value="#ffffff">
+
+    <br><br>
+
+    <!-- 修改文字颜色 -->
+    <label for="edit-text-color">文字颜色：</label>
+    <input type="color" id="edit-text-color" value="#333333">
+
+    <br><br>
+
+    <button type="button" id="apply-custom">应用修改</button>
+
+</div>
+
+        </section>
+
+        <!--开发寄语-->
+        <section id="developer-note">
+
+            <h2>Note from the Developer</h2>
+
+            <div class="note-content">
+
+                <p class="note-intro">
+                    关于音乐，也关于这个小项目。
+                </p>
+
+                <p>
+                    Album Grid 是一个用于记录和分享个人音乐喜好的小项目。
+                    我希望通过九宫格的形式，把那些值得反复聆听的专辑整理起来，
+                    让音乐不再只是播放列表中的一串名字，而成为一份可以被看见的记录。
+                </p>
+
+                <p>
+                    每个人都有不同的音乐世界。
+                    这里没有标准答案，也不需要迎合任何人的评价。
+                    选择自己喜欢的专辑，按照自己的想法排列，
+                    组成一份独属于自己的音乐档案。
+                </p>
+<!-- 附加信息 -->
+
+<div class="extra-notes">
+
+    <details>
+        <summary>技术支持与素材来源</summary>
+
+        <div class="extra-content">
+            <p>感谢GPT大人对于我学习代码和网页排版以及找寻开发工具部署api的大力支持ヽ(●´∀`●)ﾉ
+               感谢第三方的网易云音乐api接入工具，满足了我的小众宝藏资源要求
+               感谢腾讯云帮我实现了数据的云端获取
+               也感谢被我放弃的苹果官方接口（曲库太少）、musicbrainz（服务器永远没空）、discogs（连接永远不稳定）这三个数据源
+               最后当然是感谢各位同学的宝贵意见，你们用的开心就是我最大的荣幸(“￣▽￣)-o█ █o-(￣▽￣”)/
+            </p>
+        </div>
+    </details>
+
+    <details>
+        <summary>杂谈</summary>
+
+        <div class="extra-content">
+            <p>关注porter robinson谢谢喵，关注acloudyskye谢谢喵，关注v是兔子谢谢喵。。。。。
+                背景专辑封面来源：
+                1	i felt like a sketch--key vs. locket
+                2	Crown of Cuteness--.｡ﾟ+..Curren｡+..｡ﾟ+
+                3	I Became Birds--Home Is Where
+                4	scrobelly--scro / underbelly
+                5	海と、その深さについて--gyr0
+                6	潜水--sidenerds
+                7	Nurture--Porter Robinson
+                8	Worlds--Porter Robinson
+                9	In Rainbows--Radiohead
+                10	Rebound--くだらない1日(kudaranai1nichi)
+                11	疼痛部--v是兔子wishtoday
+                12	what do you want!--acloudyskye
+                13	Deathconsciousness--Have a Nice Life
+                14	For Long Tomorrow--toe
+                15	Velocity: Design: Comfort.--Sweet Trip
+                16	Ants From Up There--Black Country,New Road
+                17	hades (the nine stages of change at the deceased remains)--死んだ僕の彼女(My Dead Girlfriend)
+                18	Evocation--KOAN Sound
+                19  Just Got Back From the Discomfort—We're Alright--The Brave Little Abacus
+            </p>
+        </div>
+    </details>
+
+</div>
+                <p class="note-signature">
+                    Designed & Developed by WMW001
+                </p>
 
             </div>
-            
+
         </section>
 
     </main>
-
+<!-- 九宫格 PNG 导出工具 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="script.js"></script>
+
+   <!-- 背景专辑封面 -->
+<div id="background-albums">
+
+    <img src="images/i felt like a sketch.jpg" alt="">
+    <img src="images/Crown of Cuteness.png" alt="">
+    <img src="images/I Became Birds.jpg" alt="">
+    <img src="images/scrobelly.jpg" alt="">
+    <img src="images/海と、その深さについて.jpg" alt="">
+    <img src="images/潜水.jpg" alt="">
+    <img src="images/Nurture.jpg" alt="">
+    <img src="images/Worlds.jpg" alt="">
+    <img src="images/In Rainbows.jpg" alt="">
+    <img src="images/Rebound.jpg" alt="">
+    <img src="images/疼痛部.jpg" alt="">
+    <img src="images/what do you want!.jpg" alt="">
+    <img src="images/Deathconsciousness.jpg" alt="">
+    <img src="images/For Long Tomorrow.jpg" alt="">
+    <img src="images/Velocity Design Comfort.png" alt="">
+    <img src="images/Ants From Up There.jpg" alt="">
+    <img src="images/hades (the nine stages of change at the deceased remains).jpg" alt="">
+    <img src="images/Evocation.jpg" alt="">
+    <img src="images/Just Got Back From the Discomfort—We're Alright.png" alt="">
+
+</div>
 
 </body>
 
